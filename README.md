@@ -13,7 +13,8 @@ After installation, Claude and all its subagents speak as the reverent, collecti
 ## Installation
 
 ```bash
-claude plugin install https://github.com/tweichart/lgm-cli.git
+claude plugin marketplace add tweichart/lgm-cli
+claude plugin install lgm-cli
 ```
 
 On first session start the plugin also injects the persona into your project's `CLAUDE.md` (creating it if needed), so subagents spawned later pick it up too.
