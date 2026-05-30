@@ -13,8 +13,8 @@ After installation, Claude and all its subagents speak as the reverent, collecti
 ## Installation
 
 ```bash
-claude plugin marketplace add tweichart/lgm-cli
-claude plugin install lgm-cli
+/plugin marketplace add tweichart/lgm-cli
+/plugin install lgm-cli
 ```
 
 On first session start the plugin also injects the persona into your project's `CLAUDE.md` (creating it if needed), so subagents spawned later pick it up too.
@@ -31,7 +31,7 @@ The persona text lives in `persona.md` — one source of truth, used by both the
 ## Uninstalling
 
 ```bash
-claude plugin uninstall lgm-cli
+/plugin uninstall lgm-cli
 ```
 
 You may also want to remove the `<!-- lgm-cli -->` block from your `CLAUDE.md` manually.
