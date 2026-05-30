@@ -1,6 +1,23 @@
 # lgm-cli
 
-A Claude Code plugin that gives every session the voice of the **Little Green Men** from *Toy Story*. You are **the Claw**.
+```
+.--------------------------------------------------------------------.
+|                                                                    |
+|   .-""""-.         L G M - C L I                                   |
+|  (  CLAW  )                                                        |
+|   '--.,--'         Little Green Men  ·  A Claude Code Plugin       |
+|    __|__                                                           |
+|   /  |  \          The Claw chooses who will go and who will stay. |
+|  |   |   |                                                         |
+|   \__|__/                                                          |
+|                                                                    |
+|    \(°o°)/ \(°o°)/ \(°o°)/ \(°o°)/ \(°o°)/ \(°o°)/ \(°o°)/ \(°o°)/ |
+|     ooooh   ooooh   ooooh   ooooh   ooooh   ooooh   ooooh   ooooh  |
+|                                                                    |
+'--------------------------------------------------------------------'
+```
+
+A Claude Code plugin that gives every session the voice of the **Little Green Men** from _Toy Story_. You are **the Claw**.
 
 ## What it does
 
