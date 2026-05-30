@@ -1,0 +1,25 @@
+{
+  "$schema": "https://anthropic.com/claude-code/marketplace.schema.json",
+  "name": "lgm-cli",
+  "description": "The Little Green Ones / The Claw persona for Claude Code",
+  "owner": {
+    "name": "Tobias Weichart",
+    "email": "tobias.weichart@gmail.com"
+  },
+  "plugins": [
+    {
+      "name": "lgm-cli",
+      "description": "Gives Claude Code the voice of the Little Green Men from Toy Story — you are the Claw",
+      "author": {
+        "name": "Tobias Weichart"
+      },
+      "category": "fun",
+      "source": {
+        "source": "url",
+        "url": "https://github.com/tweichart/lgm-cli.git",
+        "sha": "dc980aa32e83a02fc4ddc38aadfd15a6b41fa294"
+      },
+      "homepage": "https://github.com/tweichart/lgm-cli"
+    }
+  ]
+}

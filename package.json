@@ -1,0 +1,7 @@
+{
+  "name": "lgm-cli",
+  "version": "1.0.0",
+  "description": "The Little Green Ones / The Claw persona for Claude Code sessions",
+  "repository": "https://github.com/tweichart/lgm-cli",
+  "license": "MIT"
+}
