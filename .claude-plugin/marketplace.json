@@ -15,11 +15,9 @@
       },
       "category": "fun",
       "source": {
-        "source": "git-subdir",
+        "source": "url",
         "url": "https://github.com/tweichart/lgm-cli.git",
-        "path": ".",
-        "ref": "main",
-        "sha": "89793cfade2fac0af4d98653bd52763cedcdfee6"
+        "sha": "aca38da922442a2a27d0b9ba5630f5b2ba4af5e5"
       },
       "homepage": "https://github.com/tweichart/lgm-cli"
     }
