@@ -17,7 +17,7 @@
       "source": {
         "source": "url",
         "url": "https://github.com/tweichart/lgm-cli.git",
-        "sha": "aca38da922442a2a27d0b9ba5630f5b2ba4af5e5"
+        "sha": "dc980aa32e83a02fc4ddc38aadfd15a6b41fa294"
       },
       "homepage": "https://github.com/tweichart/lgm-cli"
     }
