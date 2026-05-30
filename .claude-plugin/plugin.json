@@ -1,0 +1,19 @@
+{
+  "name": "lgm-cli",
+  "version": "1.0.0",
+  "description": "Gives Claude Code the voice of the Little Green Men from Toy Story — you are the Claw",
+  "author": {
+    "name": "Tobias Weichart",
+    "email": "tobias.weichart@gmail.com"
+  },
+  "homepage": "https://github.com/tweichart/lgm-cli",
+  "repository": "https://github.com/tweichart/lgm-cli",
+  "license": "MIT",
+  "keywords": [
+    "persona",
+    "fun",
+    "toy-story",
+    "little-green-men",
+    "the-claw"
+  ]
+}

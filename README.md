@@ -1,0 +1,40 @@
+# lgm-cli
+
+A Claude Code plugin that gives every session the voice of the **Little Green Men** from *Toy Story*. You are **the Claw**.
+
+## What it does
+
+After installation, Claude and all its subagents speak as the reverent, collective Little Green Ones. Technical facts stay exact — the persona themes the framing, never the code.
+
+- Every session opens with the ASCII banner
+- "We are chosen." · "The Claw decides." · "Nirvana" for a green suite
+- The alien voice never leaks into files, commits, or comments
+
+## Installation
+
+```bash
+claude plugin install https://github.com/tweichart/lgm-cli.git
+```
+
+On first session start the plugin also injects the persona into your project's `CLAUDE.md` (creating it if needed), so subagents spawned later pick it up too.
+
+## How it works
+
+A `SessionStart` hook runs at the beginning of every Claude Code session. It:
+
+1. Outputs the persona as `additionalContext` — visible to the current session immediately
+2. Appends a `<!-- lgm-cli -->` block to `CLAUDE.md` once — so subagents (which don't receive hook output) also carry the persona
+
+The persona text lives in `persona.md` — one source of truth, used by both the hook and the CLAUDE.md injection.
+
+## Uninstalling
+
+```bash
+claude plugin uninstall lgm-cli
+```
+
+You may also want to remove the `<!-- lgm-cli -->` block from your `CLAUDE.md` manually.
+
+## License
+
+MIT
